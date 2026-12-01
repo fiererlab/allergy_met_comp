@@ -1,0 +1,144 @@
+County,FIPS
+"Jefferson, AL",1073
+"Maricopa, AZ",4013
+"Pima, AZ",4019
+"Alameda, CA",6001
+"Contra Costa, CA",6013
+"Fresno, CA",6019
+"Kern, CA",6029
+"Los Angeles, CA",6037
+"Orange, CA",6059
+"Riverside, CA",6065
+"Sacramento, CA",6067
+"San Bernardino, CA",6071
+"San Diego, CA",6073
+"San Francisco, CA",6075
+"San Joaquin, CA",6077
+"San Mateo, CA",6081
+"Santa Clara, CA",6085
+"Stanislaus, CA",6099
+"Ventura, CA",6111
+"Adams, CO",8001
+"Arapahoe, CO",8005
+"Denver, CO",8031
+"El Paso, CO",8041
+"Jefferson, CO",8059
+"Fairfield, CT",9001
+"Hartford, CT",9003
+"New Haven, CT",9009
+"New Castle, DE",10003
+"District of Columbia, DI",11001
+"Brevard, FL",12009
+"Broward, FL",12011
+"Duval, FL",12031
+"Hillsborough, FL",12057
+"Lee, FL",12071
+"Miami-Dade, FL",12086
+"Orange, FL",12095
+"Palm Beach, FL",12099
+"Pasco, FL",12101
+"Pinellas, FL",12103
+"Polk, FL",12105
+"Volusia, FL",12127
+"Cobb, GA",13067
+"DeKalb, GA",13089
+"Fulton, GA",13121
+"Gwinnett, GA",13135
+"Ada, ID",16001
+"Cook, IL",17031
+"DuPage, IL",17043
+"Kane, IL",17089
+"Lake, IL",17097
+"Will, IL",17197
+"Marion, IN",18097
+"Polk, IA",19153
+"Johnson, KS",20091
+"Sedgwick, KS",20173
+"Jefferson, KY",21111
+"Anne Arundel, MD",24003
+"Baltimore, MD",24005
+"Montgomery, MD",24031
+"Prince George's, MD",24033
+"Baltimore City, MD",24510
+"Bristol, MA",25005
+"Essex, MA",25009
+"Middlesex, MA",25017
+"Norfolk, MA",25021
+"Plymouth, MA",25023
+"Suffolk, MA",25025
+"Worcester, MA",25027
+"Kent, MI",26081
+"Macomb, MI",26099
+"Oakland, MI",26125
+"Wayne, MI",26163
+"Hennepin, MN",27053
+"Ramsey, MN",27123
+"Jackson, MO",29095
+"St. Louis, MO",29189
+"Douglas, NE",31055
+"Clark, NV",32003
+"Bergen, NJ",34003
+"Camden, NJ",34007
+"Essex, NJ",34013
+"Hudson, NJ",34017
+"Middlesex, NJ",34023
+"Monmouth, NJ",34025
+"Morris, NJ",34027
+"Ocean, NJ",34029
+"Passaic, NJ",34031
+"Union, NJ",34039
+"Bernalillo, NM",35001
+"Bronx, NY",36005
+"Erie, NY",36029
+"Kings, NY",36047
+"Monroe, NY",36055
+"Nassau, NY",36059
+"New York, NY",36061
+"Queens, NY",36081
+"Suffolk, NY",36103
+"Westchester, NY",36119
+"Guilford, NC",37081
+"Mecklenburg, NC",37119
+"Wake, NC",37183
+"Cuyahoga, OH",39035
+"Franklin, OH",39049
+"Hamilton, OH",39061
+"Montgomery, OH",39113
+"Summit, OH",39153
+"Oklahoma, OK",40109
+"Tulsa, OK",40143
+"Multnomah, OR",41051
+"Washington, OR",41067
+"Allegheny, PA",42003
+"Bucks, PA",42017
+"Chester, PA",42029
+"Delaware, PA",42045
+"Lancaster, PA",42071
+"Montgomery, PA",42091
+"Philadelphia, PA",42101
+"Providence, RI",44007
+"Greenville, SC",45045
+"Davidson, TN",47037
+"Shelby, TN",47157
+"Bexar, TX",48029
+"Collin, TX",48085
+"Dallas, TX",48113
+"Denton, TX",48121
+"El Paso, TX",48141
+"Fort Bend, TX",48157
+"Harris, TX",48201
+"Hidalgo, TX",48215
+"Montgomery, TX",48339
+"Tarrant, TX",48439
+"Travis, TX",48453
+"Williamson, TX",48491
+"Salt Lake, UT",49035
+"Utah, UT",49049
+"Fairfax, VA",51059
+"Clark, WA",53011
+"King, WA",53033
+"Pierce, WA",53053
+"Snohomish, WA",53061
+"Spokane, WA",53063
+"Dane, WI",55025
+"Milwaukee, WI",55079

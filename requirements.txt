@@ -1,0 +1,20 @@
+# Packages the scripts import, at the versions used for the paper (Python 3.8).
+# The full environment the analysis ran in is in environment/ (Dockerfile + requirements-cpu-full.txt).
+catboost==1.2.10
+lightgbm==4.6.0
+xgboost==2.1.4
+optuna==4.5.0
+scikit-learn==1.2.2
+statsmodels==0.13.5
+shap==0.44.1
+numba==0.58.1
+llvmlite==0.41.1
+numpy==1.23.4
+pandas==1.5.3
+scipy==1.10.1
+matplotlib==3.6.2
+seaborn==0.12.2
+tqdm==4.65.0
+jupyter==1.0.0
+nbconvert==7.2.5
+# Optional: geopandas (state outlines on the uplift map; a plain scatter is drawn without it).
